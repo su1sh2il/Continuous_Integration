@@ -9,8 +9,8 @@ def cube(n):
     return n ** 3
 
 # Function to test fifth power
-def fifth_power(n):
-    return n ** 5
+def fourth_power(n):
+    return n ** 4
 
 # Testing the square function
 def test_square():
@@ -23,9 +23,9 @@ def test_cube():
     assert cube(3) == 27, "Test Failed: Cube of 3 should be 27"
 
 # Testing the fifth power function
-def test_fifth_power():
-    assert fifth_power(2) == 32, "Test Failed: Fifth power of 2 should be 32"
-    assert fifth_power(3) == 243, "Test Failed: Fifth power of 3 should be 243"
+def test_fourth_power():
+    assert fourth_power(2) == 16, "Test Failed: Fifth power of 2 should be 32"
+    assert fourth_power(3) == 81, "Test Failed: Fifth power of 3 should be 243"
 
 # Test for invalid input
 def test_invalid_input():
